@@ -1,0 +1,62 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+.head {
+    text-align: center;
+}
+.reset {
+    position: relative;
+    top: 30px;
+    left: 700px;
+    height: 40px;
+    width: 120px;
+}
+.playground {
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 100px;
+}
+.stone {
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 10cm;
+    background-image: url('stone.png');
+    background-size: cover;
+}
+.paper {
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 10cm;
+    background-image: url('paper.png');
+    background-size: cover;
+}
+.scissor {
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 10cm;
+    background-image: url('scissor.png');
+    background-size: cover;
+}
+.para {
+    background-color: red;
+    position: relative;
+    top: 100px;
+    height: 50px;
+    font-size: xx-large;
+    text-align: center;
+}
+.userPara {
+    background-color: orange;
+    position: relative;
+    top: 150px;
+    left: 600px;
+    height: 100px;
+    width: 300px;
+    text-align : center;
+    font-size: xx-large;
+}
